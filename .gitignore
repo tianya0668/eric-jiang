@@ -1,0 +1,40 @@
+# ---- 操作系统 ----
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+
+# ---- Office / WPS 临时文件 ----
+~$*
+*.tmp
+*.temp
+.~lock.*#
+
+# ---- 编辑器 / IDE ----
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ---- 依赖与构建产物 ----
+node_modules/
+dist/
+build/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# ---- 密钥与本地配置 ----
+.env
+.env.local
+*.pem
+*.key
+credentials.json
+
+# ---- 日志 ----
+*.log
+npm-debug.log*
+yarn-error.log*
